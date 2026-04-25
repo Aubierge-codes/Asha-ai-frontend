@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@source "../index.html";
+@source "./**/*.{js,ts,jsx,tsx}";
+@variant dark (&:where(.dark, .dark *));
+/* Target the scrollbar for the chat body */
+main::-webkit-scrollbar {
+  width: 6px;
+}
+
+main::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+main::-webkit-scrollbar-thumb {
+ 
+  background-color: #7421d2; 
+  border-radius: 20px;
+}
+
+
+.dark main::-webkit-scrollbar-thumb {
+  background-color: #f8b2b2;
+}
+
+.scrollbar-custom {
+  scroll-behavior: smooth;
+  transform: translateZ(0);
+  -webkit-overflow-scrolling: touch; 
+  overscroll-behavior-y: contain;
+}
+
+
+.scrollbar-custom::-webkit-scrollbar-thumb {
+  background-color: #ff5e7e;
+  border-radius: 10px;
+  border: 2px solid transparent; 
+  background-clip: content-box;
+}
